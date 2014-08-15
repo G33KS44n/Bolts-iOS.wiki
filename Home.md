@@ -1,1 +1,1 @@
-Welcome to the Bolts-iOS wiki!
+Welcome to the Bolts-iOS wiki.
